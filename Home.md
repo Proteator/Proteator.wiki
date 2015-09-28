@@ -120,8 +120,6 @@ For usage of <i>Proteator</i>, we recommend the web browser <i>Google Chrome</i>
     The sequence viewer is used under <a href="https://github.com/ljgarcia/biojs-vis-sequence/blob/master/LICENSE">Apache License 2.0</a>. It was created by <a href="https://github.com/greenify">
     <i>greenify</i></a> and <a href="https://github.com/ljgarcia"><i>ljgarcia</i></a> on <a href="http://biojs.io/">biojs.io</a>.
     </p>
-
-<a href="index.html">Return to main page.</a>
 </div>
 </body>
 </html>
