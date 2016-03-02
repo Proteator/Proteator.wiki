@@ -2,6 +2,7 @@
 <head lang="en">
     <meta charset="UTF-8">
     <title>Manual for Proteator</title>
+[Proteator](http://proteator.appspot.com)
     <link rel="stylesheet" type="text/css" href="style/main.css">
     <style>
         h1,h2,h3,h4,p{
